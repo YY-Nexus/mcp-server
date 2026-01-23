@@ -84,7 +84,7 @@ typing-inspection==0.4.0
     # via
     #   pydantic
     #   pydantic-settings
-urllib3==2.4.0
+urllib3==2.6.3
     # via volcengine-python-sdk
 uvicorn==0.34.2
     # via mcp
