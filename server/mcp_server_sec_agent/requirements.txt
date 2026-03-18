@@ -41,7 +41,7 @@ mcp @ git+https://github.com/zihengli-bytedance/python-sdk.git@3ff71057c9e60a20f
     # via mcp-server-sec-agent (pyproject.toml)
 mdurl==0.1.2
     # via markdown-it-py
-pip==25.1.1
+pip==26.0
     # via mcp-server-sec-agent (pyproject.toml)
 pydantic==2.11.4
     # via
@@ -90,7 +90,7 @@ typing-inspection==0.4.0
     # via
     #   pydantic
     #   pydantic-settings
-urllib3==2.4.0
+urllib3==2.6.3
     # via
     #   requests
     #   volcengine-python-sdk
