@@ -80,7 +80,7 @@ python-dotenv==1.1.0
     # via
     #   mcp
     #   pydantic-settings
-python-multipart==0.0.20
+python-multipart==0.0.22
     # via mcp
 rich==14.0.0
     # via typer
@@ -115,7 +115,7 @@ typing-inspection==0.4.1
     # via
     #   pydantic
     #   pydantic-settings
-urllib3==2.4.0
+urllib3==2.6.3
     # via volcengine-python-sdk
 uvicorn==0.34.2
     # via mcp
