@@ -8,7 +8,7 @@ dependencies = [
     "mcp>=1.6.0",
     "pydantic==2.10.6",
     "concurrent-log-handler==0.9.25",
-    "dynaconf==3.2.10",
+    "dynaconf==3.2.13",
     "jsonref==1.1.0",
     "tool_server_client==1.0.0rc7",
 ]
