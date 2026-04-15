@@ -53,7 +53,7 @@ python-dotenv==1.1.0
     # via
     #   mcp
     #   pydantic-settings
-python-multipart==0.0.20
+python-multipart==0.0.26
     # via mcp
 rich==14.0.0
     # via typer
