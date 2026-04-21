@@ -8,7 +8,7 @@ dependencies = [
     "httpx>=0.28.1",
     "mcp[cli] @ git+https://github.com/zihengli-bytedance/python-sdk.git@temp-for-volc",
     "tos>=2.8.1",
-    "python-dotenv>=1.0.1",
+    "python-dotenv>=1.2.2",
     "uvicorn>=0.34.0",
 ]
 [build-system]
