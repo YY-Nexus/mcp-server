@@ -49,11 +49,11 @@ pygments==2.19.1
     # via rich
 python-dateutil==2.9.0.post0
     # via volcengine-python-sdk
-python-dotenv==1.1.0
+python-dotenv==1.2.2
     # via
     #   mcp
     #   pydantic-settings
-python-multipart==0.0.20
+python-multipart==0.0.26
     # via mcp
 rich==14.0.0
     # via typer

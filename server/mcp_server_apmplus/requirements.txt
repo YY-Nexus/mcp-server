@@ -45,7 +45,7 @@ pydantic-settings==2.9.1
     # via mcp
 python-dateutil==2.9.0.post0
     # via volcengine-python-sdk
-python-dotenv==1.1.0
+python-dotenv==1.2.2
     # via pydantic-settings
 requests==2.32.3
     # via mcp-server-apmplus (pyproject.toml)
