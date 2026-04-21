@@ -55,7 +55,7 @@ pygments==2.19.1
     # via rich
 python-dateutil==2.9.0.post0
     # via volcengine-python-sdk
-python-dotenv==1.1.0
+python-dotenv==1.2.2
     # via
     #   mcp
     #   pydantic-settings
